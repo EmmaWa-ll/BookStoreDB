@@ -1,0 +1,33 @@
+﻿# Ignore build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# VS Code folders
+.vscode/
+
+# Visual Studio folders
+.vs/
+
+# Logs
+*.log
+
+# Environment / secrets
+appsettings.Development.json
+
+# EF Core migrations cache
+Migrations/
+
+# Auto-generated files
+*.db
+*.mdf
+*.ldf
+*.sqlite
+
+# Publish output
+publish/
+
+
